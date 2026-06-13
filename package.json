@@ -1,6 +1,6 @@
 {
   "name": "@n8n-dev/n8n-nodes-apisetu-gov-hsscboardmh",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Maharashtra Board Class X and XII marksheets and certificates available in DigiLocker.",
   "license": "MIT",
   "homepage": "https://n8n-code.github.io/n8n-dev/#/n8n-nodes-apisetu-gov-hsscboardmh",
